@@ -1,10 +1,11 @@
 # BikeBuddy (steps 1 and 2)
-Needs Node.js 20.6+ and MySQL 8.0.16+.
+Needs Node.js 22.5+.
 
-1. Database: `mysql -u root -p < server/schema.sql`
-2. API: `cd server && cp .env.example .env` (edit it), then `npm install && npm run dev`
-3. Frontend (second terminal, project root): `npm install && npm run dev`, open http://localhost:5173
-4. Tests (third terminal, API running): `cd server && npm test`. Use a development database; it adds test rows.
+1. API/database: `cd server && cp .env.example .env` (set a local `JWT_SECRET`), then `npm install && npm run dev`. SQLite creates `server/bikebuddy.sqlite` automatically; no separate database service is needed.
+2. Frontend (second terminal, project root): `npm install && npm run dev`, open http://localhost:5173
+3. Tests (third terminal, API running): `cd server && npm test`. Tests use the local database and add test rows.
+
+The local SQLite database is temporary test storage. Back it up or export any data you need before replacing it with Supabase.
 
 API: register, login; bikes (GET, POST, PUT); rides (GET, POST, PUT, DELETE), my-rides; bookings (GET, POST, PATCH); notifications.
 Not yet built: reviews API, identity/phone/email/bike verification, rate limiting, chat, admin.
