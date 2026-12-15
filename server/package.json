@@ -1,0 +1,2 @@
+{"name":"bikebuddy-api","private":true,"type":"module","scripts":{"dev":"node --env-file=.env index.js","test":"node test.mjs"},
+"dependencies":{"express":"^5.1.0","mysql2":"^3.11.0","bcryptjs":"^2.4.3","jsonwebtoken":"^9.0.2"}}

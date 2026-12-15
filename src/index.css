@@ -1,0 +1,8 @@
+@import "tailwindcss";
+@theme { --color-navy:#0b1736; --color-blue:#1769ff; --color-orange:#ff7a1a; --font-sans:Barlow,sans-serif; --font-head:"Barlow Condensed",sans-serif; }
+body { @apply bg-slate-50 text-navy; }
+h1,h2,h3 { @apply font-head; }
+.card { @apply bg-white rounded-2xl border border-slate-200 p-5; }
+.btn { @apply rounded-xl bg-orange px-4 py-2 font-semibold text-navy disabled:opacity-50; }
+.alt { @apply rounded-xl border border-blue px-4 py-2 font-semibold text-blue; }
+.input { @apply w-full rounded-xl border border-slate-300 bg-white px-3 py-2 text-navy; }
